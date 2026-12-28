@@ -3,6 +3,7 @@
 Every Yu-Gi-Oh! card in one JSON file, used by the Fang rules engine. Text and data only, no card images.
 
 - `carte.json`: 14764 cards, one per line, sorted by id.
+- `tavolo.txt`: the same cards as tab-separated text, read by the Fang table in VRChat.
 - `versione.json`: source version, date, card count, size and SHA-256 of `carte.json`.
 
 | Field | Meaning |
